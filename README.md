@@ -3,7 +3,7 @@
 🎓 **BTech in Computer Science & Engineering** — RGUKT R.K. Valley  
 💻 **Full-Stack Web Developer (In Progress)**  
 📊 Exploring **Data Science & AI Web Applications**  
-🌍 Long-term goal: **Study & Work Abroad (UK 🇬🇧)**
+🌍 Long-term goal: **Study & Work Abroad (Japan or UK 🇬🇧)**
 
 I build real projects with clean code, learn consistently, and share my progress.
 
