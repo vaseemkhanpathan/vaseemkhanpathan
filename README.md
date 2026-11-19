@@ -1,92 +1,34 @@
-# 👋 Hello, I'm **Pathan Vaseem Khan**
+# Hi, I'm Pathan Vaseem Khan 👋
+**3rd-Year CSE Undergrad @ RGUKT RK Valley | Full-Stack Builder**
 
-🎓 **BTech in Computer Science & Engineering** — RGUKT R.K. Valley  
-💻 **Full-Stack Web Developer (In Progress)**  
-📊 Exploring **Data Science & AI Web Applications**  
-🌍 Long-term goal: **Study & Work Abroad (Japan or UK 🇬🇧)**
-
-I build real projects with clean code, learn consistently, and share my progress.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/vaseemkhanpathan)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-red?style=flat&logo=gmail)](mailto:vaseemlaptop@gmail.com)
 
 ---
 
-## 🧠 About Me
-
-- 🌱 Currently improving **Full-Stack Development**
-- 🔁 Exploring **Data Science & Machine Learning**
-- 📈 Practicing **DSA actively**
-- 💼 Goal: Build impactful tech products
-- 🚀 Open to internships & collaboration
+### 🚀 About Me
+- 🎓 **Academics:** 3rd Year B.Tech CSE at RGUKT RK Valley (CGPA: 7.8/10, PUC: 8.9/10).
+- 💻 **Core Focus:** Full-Stack Web Engineering (Node.js, Express, PHP, MySQL, MongoDB, TypeScript, Docker).
+- 🏆 **Hackathons:** Smart India Hackathon (SIH) Internal Selection | Omnitrix AI Fraud Shield Consolation Prize.
+- 🎯 **Looking for:** 3-Month Summer 2027 SDE / Full-Stack Internship (Hyderabad, Bengaluru, AP, Remote).
 
 ---
 
-## 🛠 Tech Stack
-
-### 💻 Frontend
-HTML • CSS • Bootstrap • JavaScript
-
-### ⚙️ Backend
-PHP • MySQL
-
-### 🐍 Tools & Languages
-Python (basics — DS/ML), Git & GitHub, VS Code, Linux (basic)
+### 🛠️ Technical Arsenal
+- **Languages:** JavaScript (ES6+), Java, TypeScript, PHP, Python, C
+- **Backend & DB:** Node.js, Express.js, PHP, MySQL, MongoDB, REST APIs
+- **DevOps & Tools:** Docker, Git, GitHub, Postman, Netlify, Streamlit Cloud, Linux CLI
 
 ---
 
-## 📁 Featured Projects
+### 📌 Featured Repositories & Working Demos
 
-### 📌 CSE Smart Attendance Management System  
-**QR-based Attendance System for College**  
-- Faculty login panel  
-- QR generation & tracking  
-- Student attendance scan  
-- Date-wise & subject-wise reports  
-- Export attendance Excel / PDF
-
-🔗 **Live Demo:** https://docker-wtproject.onrender.com  
-🛠 Tech: PHP, MySQL, JS, HTML, CSS, Bootstrap  
-
-*(More quality projects coming soon...)*
+| Project | Stack | Status / Demo |
+| :--- | :--- | :--- |
+| **[EcoSpark](https://github.com/vaasp12233/ecospark-sih)** | TypeScript, React, CSS, Netlify | 🟢 [Live Demo](https://ecospark-sih.netlify.app) (SIH Winner) |
+| **[AI Fraud Shield Pro](https://github.com/vaasp12233/ai-fraud-shield)** | Python, Streamlit, Scikit-Learn | 🟢 [Live Demo](https://testinghack2k26-ppqncsatmhhwz89s5spghq.streamlit.app) (Award Winner) |
+| **[CSE Smart Attendance](https://github.com/vaasp12233/cse-smart-attendance)** | PHP, MySQL, Docker, Bootstrap | 🐳 [Dockerized Repo](https://github.com/vaasp12233/cse-smart-attendance) |
+| **Travel Together** | MERN Stack | 🚧 *In Active Development (Shipping Dec 2026)* |
 
 ---
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vaasp12233&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vaasp12233&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=vaasp12233&theme=tokyonight)
-
----
-
-## 💻 Coding Profiles
-
-### 💡 LeetCode
-![LeetCode Stats](https://leetcard.jacoblin.cool/lWrrEMQ1u1?theme=dark&font=Karma)  
-🔗 https://leetcode.com/u/lWrrEMQ1u1/
-
-### 🟢 GeeksforGeeks
-![GeeksforGeeks Stats](https://gfgstatscard.vercel.app/vaseemladix)  
-🔗 https://www.geeksforgeeks.org/profile/vaseemladix?tab=userhandle
-
----
-
-## 📫 Connect With Me
-
-- 💼 **LinkedIn:** https://www.linkedin.com/in/vaseem-khan-pathan-047697303  
-- 🐙 **GitHub:** https://github.com/vaasp12233  
-- 🐦 **X (Twitter):** https://x.com/VaseemKhan94465  
-- 📧 **Email:** vaseemlaptop@gmail.com  
-
----
-
-## 🌟 Fun Facts
-
-- ☕ Powered by coffee and curiosity  
-- 🧠 I enjoy solving problems, building systems  
-- 📌 I believe in **consistency > Talent**
-
----
-
-⭐️ *If you like my work, feel free to star my repositories!*  
-🤝 *Open to collaborations and learning opportunities.*
+*Open to code reviews, technical discussions, and internship opportunities!*
