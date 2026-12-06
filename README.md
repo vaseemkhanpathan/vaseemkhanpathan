@@ -2,7 +2,7 @@
 **3rd-Year CSE Undergrad @ RGUKT RK Valley | Full-Stack Builder**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/vaseemkhanpathan)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-red?style=flat&logo=gmail)](mailto:vaseemlaptop@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-red?style=flat&logo=gmail)](mailto:vaseemkhanpathan21@gmail.com)
 
 ---
 
@@ -25,9 +25,9 @@
 
 | Project | Stack | Status / Demo |
 | :--- | :--- | :--- |
-| **[EcoSpark](https://github.com/vaasp12233/ecospark-sih)** | TypeScript, React, CSS, Netlify | 🟢 [Live Demo](https://ecospark-sih.netlify.app) (SIH Winner) |
-| **[AI Fraud Shield Pro](https://github.com/vaasp12233/ai-fraud-shield)** | Python, Streamlit, Scikit-Learn | 🟢 [Live Demo](https://testinghack2k26-ppqncsatmhhwz89s5spghq.streamlit.app) (Award Winner) |
-| **[CSE Smart Attendance](https://github.com/vaasp12233/cse-smart-attendance)** | PHP, MySQL, Docker, Bootstrap | 🐳 [Dockerized Repo](https://github.com/vaasp12233/cse-smart-attendance) |
+| **[EcoSpark](https://github.com/vaseemkhanpathan/ecospark-sih)** | TypeScript, React, CSS, Netlify | 🟢 [Live Demo](https://ecospark-sih.netlify.app) (SIH Winner) |
+| **[AI Fraud Shield Pro](https://github.com/vaseemkhanpathan/ai-fraud-shield)** | Python, Streamlit, Scikit-Learn | 🟢 [Live Demo](https://testinghack2k26-ppqncsatmhhwz89s5spghq.streamlit.app) (Award Winner) |
+| **[CSE Smart Attendance](https://github.com/vaseemkhanpathan/cse-smart-attendance)** | PHP, MySQL, Docker, Bootstrap | 🐳 [Dockerized Repo](https://github.com/vaseemkhanpathan/cse-smart-attendance) |
 | **Travel Together** | MERN Stack | 🚧 *In Active Development (Shipping Dec 2026)* |
 
 ---
