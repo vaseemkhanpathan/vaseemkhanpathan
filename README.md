@@ -1,4 +1,4 @@
-# Hi, I'm Pathan Vaseem Khan 👋
+# Hi, I'm Vaseem Khan Pathan 👋
 **3rd-Year CSE Undergrad @ RGUKT RK Valley | Full-Stack Builder**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/vaseemkhanpathan)
